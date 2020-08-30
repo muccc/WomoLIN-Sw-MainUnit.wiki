@@ -14,7 +14,7 @@ Bisher werden folgende Signale unterstützt:
 # Funktion der roten Control LED
 * LED ON, wenn das Byte '^' empfangen wird. 
 * LED OFF, wenn das Byte '$' empfangen wird.
-D.h. beim Empfang eines gültigen Signales z.B. ^GetSignals;GET$ blinkt die LED kurz auf.
+* D.h. beim Empfang eines gültigen Signales z.B. ^GetSignals;GET$ blinkt die LED kurz auf.
 
 # Beschreibung der Signale
 
