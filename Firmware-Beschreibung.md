@@ -21,12 +21,12 @@ D.h. beim Empfang eines gültigen Signales z.B. ^GetSignals;GET$ blinkt die LED 
 
 ### Abfrage der Signalanzahl
 
-Vom PC senden: ^GetSignals;GET$
-Controlboard sendet: ^GetSignals;33$
+* Vom PC senden: ^GetSignals;GET$
+* Controlboard sendet: ^GetSignals;33$
 
 ### Abfrage eines Signales z.B. Signal 1
-Vom PC senden: ^GetSignals;GET,1$
-Controlboard sendet: ^GetSignals;GetBirelayK1$
+* Vom PC senden: ^GetSignals;GET,1$
+* Controlboard sendet: ^GetSignals;GetBirelayK1$
 
 ### Python Testskript
 https://github.com/muccc/WomoLIN-Sw-MainUnit/blob/develop/Python/GetSignals.py
