@@ -88,3 +88,5 @@ https://github.com/muccc/WomoLIN-Sw-MainUnit/blob/develop/Python/ToggleAllExtRel
 * Vom PC senden: ^GetBme680Humidity;GET$
 * Controlboard sendet: ^GetBme680Humidity;58.125$
 
+### Python Testskript
+https://github.com/muccc/WomoLIN-Sw-MainUnit/blob/develop/Python/GetBme680MeasValues.py
