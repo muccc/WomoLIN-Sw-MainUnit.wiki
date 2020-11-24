@@ -16,7 +16,7 @@ Als erstes müsst Ihr dieses Projekt über git clonen. Am Besten macht Ihr das w
 1. Anlegen eines WomoLIN Ordners in Eurem Homeverzeichnis (hier caravan) anlegen:<br/>
 **mkdir /home/caravan/WomoLIN**
 2. In diesen Ordner clonen wir jetzt das Repo an:<br/>
-**git clone https://github.com/muccc/WomoLIN-Sw-MainUnit.git /home/**<br/>
+**git clone https://github.com/muccc/WomoLIN-Sw-MainUnit.git /home/caravan/WomoLIN**<br/>
 3. Anlegen eines build Verzeichnisses für unsere Firmware:<br/>
 **mkdir /home/caravan/WomoLIN/build_mainunit**
 
