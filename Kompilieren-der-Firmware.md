@@ -15,7 +15,7 @@ In dieser Anleitung benennen wir einen Beispiel User "caravan".
 Als erstes müsst Ihr dieses Projekt über git clonen. Am Besten macht Ihr das wie folgt:
 1. Anlegen eines WomoLIN Ordners in Eurem Homeverzeichnis (hier caravan) anlegen:<br/>
 **mkdir /home/caravan/WomoLIN**
-2. In diesen Ordner clonen wir jetzt das Repo an:<br/>
+2. In diesen Ordner clonen wir jetzt das Repo:<br/>
 **git clone https://github.com/muccc/WomoLIN-Sw-MainUnit.git /home/caravan/WomoLIN**<br/>
 3. Anlegen eines build Verzeichnisses für unsere Firmware:<br/>
 **mkdir /home/caravan/WomoLIN/build_mainunit**
@@ -26,7 +26,7 @@ Voraussetzung ist eine valide Docker Installation auf Eurem Rechner.
 1. **cd /home/caravan/WomoLIN/WomoLIN-Sw-MainUnit/Docker**
 2. **./build_gcc9.sh**
 <br/>
-Das Skript erzeugt Euch nun einen Container mit den gcc9 Kompilerumgebungen.
+Das Skript erzeugt Euch nun einen Container mit der gcc9 Kompilerumgebungen.
 
 # Starten des Docker Containers
 Der Dockercontainer kann nun wie folgt gestartet werden:
@@ -34,7 +34,7 @@ Der Dockercontainer kann nun wie folgt gestartet werden:
 2. **./start_gcc9.sh**<br/>
 <br/>
 Wenn alles funktioniert hat, seid Ihr nun im Container. 
-Euer Home Verzeichnis Caravan befindet sich im Container im Ordner
+Euer Home Verzeichnis vom User caravan befindet sich im Container, und dort im Ordner
 "/home/developer"<br/>
 
 # Firmware im Container kompilieren
